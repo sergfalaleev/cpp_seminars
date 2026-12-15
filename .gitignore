@@ -1,1 +1,21 @@
+# macOS
 .DS_Store
+
+# Сборка
+build/
+cmake-build-*/
+*.o
+*.obj
+*.out
+*.exe
+*.dSYM/
+a.out
+fleet
+task[0-9]
+
+# Настройки редакторов и clangd
+.vscode/
+.idea/
+.cache/
+compile_commands.json
+compile_flags.txt
